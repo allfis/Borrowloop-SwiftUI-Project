@@ -1,0 +1,10 @@
+{
+  "categories": [
+    { "id": 1, "name": "Tools", "icon": "wrench.and.screwdriver.fill" },
+    { "id": 2, "name": "Books", "icon": "book.fill" },
+    { "id": 3, "name": "Electronics", "icon": "headphones" },
+    { "id": 4, "name": "Sports", "icon": "figure.run" },
+    { "id": 5, "name": "Kitchen", "icon": "fork.knife" },
+    { "id": 6, "name": "Other", "icon": "shippingbox.fill" }
+  ]
+}
