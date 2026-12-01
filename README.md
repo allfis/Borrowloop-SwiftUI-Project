@@ -4,8 +4,7 @@ BorrowLoop is an iPhone app for lending and borrowing everyday things between pe
 
 The app is built with **SwiftUI** and uses **Firebase Authentication** and **Cloud Firestore** as the backend.
 
-> Final project for CSE 3218 – Mobile Computing Laboratory, Department of CSE, KUET.
-> Developed by **Allfi Sharin** (Roll: 2207117).
+
 
 ---
 
